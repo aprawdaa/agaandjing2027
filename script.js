@@ -19,6 +19,8 @@ const ICONS = {
   car:     '<path d="M3 16v-3l1.6-4.2A2 2 0 0 1 6.5 7.5h11a2 2 0 0 1 1.9 1.3L21 13v3a1 1 0 0 1-1 1h-1.5a1.5 1.5 0 0 1-3 0h-7a1.5 1.5 0 0 1-3 0H4a1 1 0 0 1-1-1z"/><path d="M4.5 12.5h15"/>',
 };
 const icon = (name) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[name] || ICONS.sparkle}</svg>`;
+/* Outside links open in a new tab; in-page anchors (#contact) must not. */
+const newTab = (href) => (/^https?:/i.test(href) ? ' target="_blank" rel="noopener"' : "");
 
 /* ---------------- Language ---------------- */
 function pickLanguage() {
@@ -56,15 +58,19 @@ function render() {
 
   $("#hotels").innerHTML = t["travel.hotels"]
     .map((h) => `<div class="card"><h3>${esc(h.name)}</h3><p class="meta">${esc(h.meta)}</p><p>${esc(h.text)}</p>
-      <a class="link" href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.cta)} →</a></div>`)
+      <a class="link" href="${esc(h.link)}"${newTab(h.link)}>${esc(h.cta)} →</a></div>`)
     .join("");
   /* While you're here — the first `lead` cards in a group run larger, the rest compact */
   $("#nearby-groups").innerHTML = t["nearby.groups"].map((g) => {
-    const cards = g.items.map((p, i) => `
-      <figure class="place${i < (g.lead || 0) ? " lead" : ""} reveal">
-        <div class="place-img"><img src="assets/places/${esc(p.img)}.jpg" alt="${esc(p.name)}" loading="lazy"></div>
-        <figcaption><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p></figcaption>
-      </figure>`).join("");
+    const cards = g.items.map((p, i) => {
+      /* a place with `link` becomes one big click target; the rest stay plain */
+      const body = `<div class="place-img"><img src="assets/places/${esc(p.img)}.jpg" alt="${esc(p.name)}" loading="lazy"></div>
+        <figcaption><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p></figcaption>`;
+      const inner = p.link
+        ? `<a class="place-link" href="${esc(p.link)}"${newTab(p.link)}>${body}</a>`
+        : body;
+      return `<figure class="place${i < (g.lead || 0) ? " lead" : ""}${p.link ? " has-link" : ""} reveal">${inner}</figure>`;
+    }).join("");
     return `<div class="place-group reveal-group">
       <p class="place-label">${esc(g.label)}</p>
       <div class="place-grid">${cards}</div>
