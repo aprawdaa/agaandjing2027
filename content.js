@@ -175,7 +175,7 @@ const TEXT = {
           text: "A lakeside castle with some forty secret passages hidden in wardrobes, bookshelves and panelling." },
         { name: "The Table Mountains", img: "table-mts", link: "https://pngs.gov.pl/",
           text: "Sandstone labyrinths and rock towers - the flat tops are the floor of a sea that covered this place a hundred million years ago. Walk the maze at Błędne Skały." },
-        { name: "Karkonosze", img: "karkonosze", link: "https://kpn.gov.pl/english-version",
+        { name: "Karkonosze", img: "karkonosze", link: "https://kpn.gov.pl/",
           text: "Aga's favourite mountains. Trails up Śnieżka start in Karpacz, and on the way stands Wang - a wooden church built in Norway eight hundred years ago, taken apart and rebuilt here in 1842." },
       ]},
     ],
