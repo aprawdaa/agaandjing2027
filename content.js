@@ -173,7 +173,7 @@ const TEXT = {
           text: "Poland's third-largest castle, perched above a wooded gorge, with thirteen garden terraces stepping down the slope. Its mistress was Princess Daisy - an Englishwoman who married into it in 1891." },
         { name: "Czocha Castle", img: "czocha", link: "https://zamekczocha.com/en/",
           text: "A lakeside castle with some forty secret passages hidden in wardrobes, bookshelves and panelling." },
-        { name: "The Table Mountains", img: "table-mts", link: "https://pngs.gov.pl/english-version",
+        { name: "The Table Mountains", img: "table-mts", link: "https://pngs.gov.pl/",
           text: "Sandstone labyrinths and rock towers - the flat tops are the floor of a sea that covered this place a hundred million years ago. Walk the maze at Błędne Skały." },
         { name: "Karkonosze", img: "karkonosze", link: "https://kpn.gov.pl/english-version",
           text: "Aga's favourite mountains. Trails up Śnieżka start in Karpacz, and on the way stands Wang - a wooden church built in Norway eight hundred years ago, taken apart and rebuilt here in 1842." },
