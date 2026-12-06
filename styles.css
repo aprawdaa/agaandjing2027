@@ -283,6 +283,19 @@ h3 { font-size: 1.45rem; }
 .place figcaption { padding: 1.1rem 1.2rem 1.3rem; }
 .place h3 { font-size: 1.1rem; margin-bottom: 0.3rem; }
 .place p { color: var(--muted); font-size: 0.84rem; line-height: 1.6; }
+/* Linked places: the whole tile is the target. A small olive arrow after the
+   name is the only mark that says "this one opens a site" — the tiles without
+   a link must look untouched. */
+.place-link { display: block; color: inherit; text-decoration: none; }
+.place.has-link h3::after {
+  content: "↗"; font-family: var(--sans); font-size: 0.62em; margin-left: 0.45em;
+  color: var(--olive); opacity: 0.75; vertical-align: 0.12em;
+  transition: opacity var(--dur-1) var(--ease), transform var(--dur-1) var(--ease);
+  display: inline-block;
+}
+.place.has-link:hover h3 { color: var(--wine-deep); }
+.place.has-link:hover h3::after { opacity: 1; transform: translate(2px, -2px); }
+.place-link:focus-visible { outline: 2px solid var(--sage); outline-offset: -4px; }
 
 
 /* ---------- Contact cards + dietary note ---------- */
