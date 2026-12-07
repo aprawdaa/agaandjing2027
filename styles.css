@@ -439,6 +439,11 @@ h3 { font-size: 1.45rem; }
    group on the same axis however many tiles it holds. */
 .hotel-group + .hotel-group { margin-top: 3.2rem; }
 .hotel-group .grid { grid-template-columns: repeat(auto-fit, minmax(230px, 290px)); justify-content: center; margin-top: 1.4rem; }
+/* A group holding a single tile gets a wider one, so a long paragraph runs
+   fewer lines. The arch radius grows with it, or the dome would flatten
+   into a rounded rectangle and leave the other tiles behind. */
+.hotel-group.solo .grid { grid-template-columns: minmax(230px, 390px); }
+.hotel-group.solo .card { border-radius: 195px 195px 10px 10px; padding: 3rem 2.2rem 2.4rem; }
 #hotels .card {
   background: var(--olive-deep); border: 1px solid var(--olive-deep);
   border-radius: 120px 120px 10px 10px; text-align: center;

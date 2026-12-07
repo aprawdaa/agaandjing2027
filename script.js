@@ -62,7 +62,7 @@ function render() {
     const cards = g.items.map((h) => `<div class="card">
       <h3>${esc(h.name)}</h3>${h.meta ? `<p class="meta">${esc(h.meta)}</p>` : ""}<p>${esc(h.text)}</p>
       <a class="link" href="${esc(h.link)}"${newTab(h.link)}>${esc(h.cta)} →</a></div>`).join("");
-    return `<div class="hotel-group reveal-group">
+    return `<div class="hotel-group${g.items.length === 1 ? " solo" : ""} reveal-group">
       <p class="place-label">${esc(g.label)}</p>
       <div class="grid">${cards}</div>
     </div>`;
