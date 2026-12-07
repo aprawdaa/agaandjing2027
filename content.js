@@ -118,11 +118,11 @@ const TEXT = {
     "stay.sub": "From rooms at the castle itself to the heart of Wrocław, whatever suits your trip.",
     "travel.hotels": [
       { name: "Topacz Castle",           meta: "On site · no travel",  text: "We have a handful of rooms held at the castle - first dibs for family and anyone travelling with small people. The hotel takes bookings as usual, but do drop us a line first and we'll do our best for you.", link: "#contact", cta: "Write to us" },
-      { name: "Q Hotel Bielany",  meta: "Near the castle · higher end",  text: "A few minutes from Topacz, for an easy morning after.",      link: "https://www.qhotels.pl/bielany-wroclawskie", cta: "Book" },
-      { name: "Hotel Bacero",     meta: "Near the castle · better price", text: "Simpler and cheaper, still right by the castle.",           link: "https://hotelbacero.com.pl/", cta: "Book" },
-      { name: "Hotel Bielany",    meta: "Near the castle · better price", text: "Right at the Bielany Wrocławskie junction, off the A4.",    link: "https://www.hotelkarczyce.com.pl/", cta: "Book" },
-      { name: "Hotel Monopol",    meta: "City centre · high end",        text: "The oldest hotel in Wrocław, right in the centre. For guests who want to explore the city too.", link: "https://monopolwroclaw.hotel.com.pl/hotel-monopol-wroclaw", cta: "Book" },
-      { name: "Altus Palace",     meta: "City centre · high end",        text: "The former Leipziger Palace by the Old Town Garden, a short walk from the Rynek.", link: "https://www.hotelaltuspalace.pl/", cta: "Book" },
+      { name: "Q Hotel Bielany",  meta: "Near the castle",  text: "A few minutes from Topacz, for an easy morning after.",      link: "https://www.qhotels.pl/bielany-wroclawskie", cta: "Book" },
+      { name: "Hotel Bacero",     meta: "Near the castle", text: "Simpler and cheaper, still right by the castle.",           link: "https://hotelbacero.com.pl/", cta: "Book" },
+      { name: "Hotel Bielany",    meta: "Near the castle", text: "Right at the Bielany Wrocławskie junction, off the A4.",    link: "https://www.hotelkarczyce.com.pl/", cta: "Book" },
+      { name: "Hotel Monopol",    meta: "Wrocław city centre",        text: "The oldest hotel in Wrocław, right in the centre. For guests who want to explore the city too.", link: "https://monopolwroclaw.hotel.com.pl/hotel-monopol-wroclaw", cta: "Book" },
+      { name: "Altus Palace",     meta: "Wrocław city centre",        text: "The former Leipziger Palace by the Old Town Garden, a short walk from the Rynek.", link: "https://www.hotelaltuspalace.pl/", cta: "Book" },
     ],
 
     "contact.kicker": "Questions",
@@ -285,11 +285,11 @@ const TEXT = {
     "stay.sub": "Od pokoi w samym zamku po centrum Wrocławia. Wybierzcie to, co Wam najbardziej pasuje.",
     "travel.hotels": [
       { name: "Zamek Topacz",         meta: "Na miejscu · bez dojazdu",     text: "Kilka pokoi w zamku trzymamy przede wszystkim dla rodziny i gości z maluchami. Hotel można też zarezerwować we własnym zakresie - ale jeżeli Was to interesuje, napiszcie najpierw do nas i zobaczymy, co da się zrobić.", link: "#contact", cta: "Napiszcie do nas" },
-      { name: "Q Hotel Bielany",      meta: "Blisko zamku · wyższy standard",  text: "Kilka minut od Topacza, dla tych, którzy chcą mieć wygodnie i blisko.", link: "https://www.qhotels.pl/bielany-wroclawskie", cta: "Zarezerwuj" },
-      { name: "Hotel Bacero",         meta: "Blisko zamku · dobra cena",       text: "Prościej i taniej, wciąż tuż obok zamku.",                             link: "https://hotelbacero.com.pl/", cta: "Zarezerwuj" },
-      { name: "Hotel Bielany",        meta: "Blisko zamku · dobra cena",       text: "Przy samym węźle Bielany Wrocławskie, zaraz przy zjeździe z A4.",      link: "https://www.hotelkarczyce.com.pl/", cta: "Zarezerwuj" },
-      { name: "Hotel Monopol",        meta: "Centrum · wysoki standard",       text: "Najstarszy hotel we Wrocławiu, w samym centrum. Dla tych, którzy chcą przy okazji zwiedzić miasto.", link: "https://monopolwroclaw.hotel.com.pl/hotel-monopol-wroclaw", cta: "Zarezerwuj" },
-      { name: "Altus Palace",         meta: "Centrum · wysoki standard",       text: "Dawny pałac Leipzigera przy Ogrodzie Staromiejskim, kilka kroków od Rynku.", link: "https://www.hotelaltuspalace.pl/", cta: "Zarezerwuj" },
+      { name: "Q Hotel Bielany",      meta: "Blisko zamku",  text: "Kilka minut od Topacza, dla tych, którzy chcą mieć wygodnie i blisko.", link: "https://www.qhotels.pl/bielany-wroclawskie", cta: "Zarezerwuj" },
+      { name: "Hotel Bacero",         meta: "Blisko zamku",       text: "Prościej i taniej, wciąż tuż obok zamku.",                             link: "https://hotelbacero.com.pl/", cta: "Zarezerwuj" },
+      { name: "Hotel Bielany",        meta: "Blisko zamku",       text: "Przy samym węźle Bielany Wrocławskie, zaraz przy zjeździe z A4.",      link: "https://www.hotelkarczyce.com.pl/", cta: "Zarezerwuj" },
+      { name: "Hotel Monopol",        meta: "Centrum Wrocławia",       text: "Najstarszy hotel we Wrocławiu, w samym centrum. Dla tych, którzy chcą przy okazji zwiedzić miasto.", link: "https://monopolwroclaw.hotel.com.pl/hotel-monopol-wroclaw", cta: "Zarezerwuj" },
+      { name: "Altus Palace",         meta: "Centrum Wrocławia",       text: "Dawny pałac Leipzigera przy Ogrodzie Staromiejskim, kilka kroków od Rynku.", link: "https://www.hotelaltuspalace.pl/", cta: "Zarezerwuj" },
     ],
 
     "contact.kicker": "Pytania",
