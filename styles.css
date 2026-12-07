@@ -434,25 +434,9 @@ h3 { font-size: 1.45rem; }
 .link:hover { color: var(--olive); letter-spacing: 0.22em; }
 
 /* ---------- Hotels: deep-olive arches, same family as the contact cards ---------- */
-/* Grouped by distance from the castle. Capping the column width keeps a
-   lone tile from stretching across the row, and centring keeps every
-   group on the same axis however many tiles it holds. */
-.hotel-group + .hotel-group { margin-top: 3.2rem; }
-.hotel-group .grid { grid-template-columns: repeat(auto-fit, minmax(230px, 290px)); justify-content: center; margin-top: 1.4rem; }
-/* A group holding a single tile gets a wider one, so a long paragraph runs
-   fewer lines. The arch radius grows with it, or the dome would flatten
-   into a rounded rectangle and leave the other tiles behind. */
-.hotel-group.solo .grid { grid-template-columns: minmax(230px, 390px); }
-.hotel-group.solo .card { border-radius: 195px 195px 10px 10px; padding: 3rem 2.2rem 2.4rem; }
-/* Collapsible groups: the lists of outside hotels fold away, so the section
-   stays short and the castle's own rooms are what you see first. */
-.hotel-group > summary { cursor: pointer; list-style: none; }
-.hotel-group > summary::-webkit-details-marker { display: none; }
-.hotel-group > summary > span { display: inline-flex; align-items: center; gap: 0.6rem; transition: color var(--dur-1) var(--ease); }
-.hotel-group > summary > span::after { content: "+"; font-size: 1rem; line-height: 1; opacity: 0.8; }
-.hotel-group[open] > summary > span::after { content: "–"; }
-.hotel-group > summary:hover > span { color: var(--olive-deep); }
-.hotel-group > summary:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+/* Three to a row on desktop, so the six tiles sit as two even rows. */
+#hotels { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) { #hotels { grid-template-columns: 1fr; } }
 #hotels .card {
   background: var(--olive-deep); border: 1px solid var(--olive-deep);
   border-radius: 120px 120px 10px 10px; text-align: center;
