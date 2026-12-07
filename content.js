@@ -135,7 +135,7 @@ const TEXT = {
     ],
     "contact.diet.title": "Dietary requirements",
     "contact.kids.title": "Childcare",
-    "contact.kids.text": "If you need a babysitter for the wedding, message us - WhatsApp works best. We're happy to arrange it with you individually, together with our wedding planner.",
+    "contact.kids.text": "If you need a babysitter for the wedding, message Carmen - WhatsApp works best. She will happily arrange it with you individually.",
     "contact.diet.text": "If you have any allergies or dietary needs, please let us know with your RSVP and we'll make sure the kitchen takes care of it.",
 
     "photos.kicker": "Gallery",
@@ -302,7 +302,7 @@ const TEXT = {
     ],
     "contact.diet.title": "Dieta i alergie",
     "contact.kids.title": "Opieka nad dziećmi",
-    "contact.kids.text": "Jeśli potrzebujecie niani na czas wesela, napiszcie do nas - najlepiej przez WhatsApp. Chętnie pomożemy to ustawić indywidualnie razem z naszą wedding plannerką.",
+    "contact.kids.text": "Jeśli potrzebujecie niani na czas wesela, napiszcie do Carmen - najlepiej przez WhatsApp. Chętnie pomoże ustawić wszystko indywidualnie.",
     "contact.diet.text": "Jeśli macie jakiekolwiek alergie lub szczególne potrzeby żywieniowe, dajcie nam znać wraz z potwierdzeniem obecności, a my zadbamy o to w kuchni.",
 
     "photos.kicker": "Galeria",
