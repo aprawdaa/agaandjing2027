@@ -444,6 +444,15 @@ h3 { font-size: 1.45rem; }
    into a rounded rectangle and leave the other tiles behind. */
 .hotel-group.solo .grid { grid-template-columns: minmax(230px, 390px); }
 .hotel-group.solo .card { border-radius: 195px 195px 10px 10px; padding: 3rem 2.2rem 2.4rem; }
+/* Collapsible groups: the lists of outside hotels fold away, so the section
+   stays short and the castle's own rooms are what you see first. */
+.hotel-group > summary { cursor: pointer; list-style: none; }
+.hotel-group > summary::-webkit-details-marker { display: none; }
+.hotel-group > summary > span { display: inline-flex; align-items: center; gap: 0.6rem; transition: color var(--dur-1) var(--ease); }
+.hotel-group > summary > span::after { content: "+"; font-size: 1rem; line-height: 1; opacity: 0.8; }
+.hotel-group[open] > summary > span::after { content: "–"; }
+.hotel-group > summary:hover > span { color: var(--olive-deep); }
+.hotel-group > summary:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
 #hotels .card {
   background: var(--olive-deep); border: 1px solid var(--olive-deep);
   border-radius: 120px 120px 10px 10px; text-align: center;
