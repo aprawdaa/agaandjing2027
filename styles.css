@@ -434,6 +434,11 @@ h3 { font-size: 1.45rem; }
 .link:hover { color: var(--olive); letter-spacing: 0.22em; }
 
 /* ---------- Hotels: deep-olive arches, same family as the contact cards ---------- */
+/* Grouped by distance from the castle. Capping the column width keeps a
+   lone tile from stretching across the row, and centring keeps every
+   group on the same axis however many tiles it holds. */
+.hotel-group + .hotel-group { margin-top: 3.2rem; }
+.hotel-group .grid { grid-template-columns: repeat(auto-fit, minmax(230px, 290px)); justify-content: center; margin-top: 1.4rem; }
 #hotels .card {
   background: var(--olive-deep); border: 1px solid var(--olive-deep);
   border-radius: 120px 120px 10px 10px; text-align: center;

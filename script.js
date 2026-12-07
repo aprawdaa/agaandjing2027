@@ -56,10 +56,17 @@ function render() {
     `<tbody>${t["travel.items"].map((r, i) => `<tr>${r.map((c, j) =>
       `<td>${j === 0 ? icon(SITE.travelIcons[i]) : ""}${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
 
-  $("#hotels").innerHTML = t["travel.hotels"]
-    .map((h) => `<div class="card"><h3>${esc(h.name)}</h3><p class="meta">${esc(h.meta)}</p><p>${esc(h.text)}</p>
-      <a class="link" href="${esc(h.link)}"${newTab(h.link)}>${esc(h.cta)} →</a></div>`)
-    .join("");
+  /* Hotels come grouped by how far they are from the castle; the group
+     label replaces the per-card meta line, so `meta` is now optional. */
+  $("#hotels").innerHTML = t["travel.hotels"].map((g) => {
+    const cards = g.items.map((h) => `<div class="card">
+      <h3>${esc(h.name)}</h3>${h.meta ? `<p class="meta">${esc(h.meta)}</p>` : ""}<p>${esc(h.text)}</p>
+      <a class="link" href="${esc(h.link)}"${newTab(h.link)}>${esc(h.cta)} →</a></div>`).join("");
+    return `<div class="hotel-group reveal-group">
+      <p class="place-label">${esc(g.label)}</p>
+      <div class="grid">${cards}</div>
+    </div>`;
+  }).join("");
   /* While you're here — the first `lead` cards in a group run larger, the rest compact */
   $("#nearby-groups").innerHTML = t["nearby.groups"].map((g) => {
     const cards = g.items.map((p, i) => {
