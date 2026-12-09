@@ -57,7 +57,8 @@ function render() {
       `<td>${j === 0 ? icon(SITE.travelIcons[i]) : ""}${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>`;
 
   $("#hotels").innerHTML = t["travel.hotels"]
-    .map((h) => `<div class="card"><h3>${esc(h.name)}</h3><p class="meta">${esc(h.meta)}</p><p>${esc(h.text)}</p>
+    .map((h) => `<div class="card">
+      <h3>${esc(h.name)}</h3>${h.meta ? `<p class="meta">${esc(h.meta)}</p>` : ""}<p>${esc(h.text)}</p>
       <a class="link" href="${esc(h.link)}"${newTab(h.link)}>${esc(h.cta)} →</a></div>`)
     .join("");
   /* While you're here — the first `lead` cards in a group run larger, the rest compact */

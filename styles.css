@@ -434,11 +434,18 @@ h3 { font-size: 1.45rem; }
 .link:hover { color: var(--olive); letter-spacing: 0.22em; }
 
 /* ---------- Hotels: deep-olive arches, same family as the contact cards ---------- */
+/* Three to a row on desktop, so the six tiles sit as two even rows. */
+#hotels { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 760px) { #hotels { grid-template-columns: 1fr; } }
 #hotels .card {
   background: var(--olive-deep); border: 1px solid var(--olive-deep);
   border-radius: 120px 120px 10px 10px; text-align: center;
   padding: 2.6rem 1.5rem 2.2rem;
+  /* grid stretches every tile to the tallest in its row, so the call to
+     action is pushed to the floor instead of floating under the text */
+  display: flex; flex-direction: column;
 }
+#hotels .card .link { margin-top: auto; padding-top: 1.2rem; }
 #hotels .card h3 { color: var(--ivory); font-size: 1.5rem; }
 #hotels .card .meta { color: #c9cc92; margin: 0.4rem 0 0.7rem; }
 #hotels .card p { color: rgba(250, 248, 245, 0.85); }
